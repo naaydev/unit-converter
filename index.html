@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Unidades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Conversor de Unidades</h1>
+        <div class="tabs">
+            <button class="active" onclick="setCategory('length')">Comprimento</button>
+            <button onclick="setCategory('weight')">Peso</button>
+            <button onclick="setCategory('temp')">Temperatura</button>
+        </div>
+        <div class="converter">
+            <input type="number" id="inputValue" value="1">
+            <select id="fromUnit"></select>
+            <div class="arrow">↓</div>
+            <select id="toUnit"></select>
+        </div>
+        <div class="result" id="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
